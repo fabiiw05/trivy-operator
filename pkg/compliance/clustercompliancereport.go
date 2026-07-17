@@ -32,7 +32,6 @@ type ClusterComplianceReportReconciler struct {
 
 // +kubebuilder:rbac:groups=aquasecurity.github.io,resources=clustercompliancereports,verbs=get;list;watch;create;update;patch;delete
 // +kubebuilder:rbac:groups=aquasecurity.github.io,resources=clustercompliancereports/status,verbs=get;update;patch
-// +kubebuilder:rbac:groups=aquasecurity.github.io,resources=clustercompliancedetailreports,verbs=get;list;watch;create;update;patch;delete
 
 func (r *ClusterComplianceReportReconciler) SetupWithManager(mgr ctrl.Manager) error {
 	return ctrl.NewControllerManagedBy(mgr).

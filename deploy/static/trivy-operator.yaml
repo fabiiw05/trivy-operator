@@ -3269,7 +3269,6 @@ rules:
 - apiGroups:
   - aquasecurity.github.io
   resources:
-  - clustercompliancedetailreports
   - clustercompliancereports
   - clusterconfigauditreports
   - clusterinfraassessmentreports
